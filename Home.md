@@ -10,8 +10,8 @@ Crime statistics are rates taken from here: http://secretariadoejecutivosnsp.gob
 http://secretariadoejecutivosnsp.gob.mx/work/models/SecretariadoEjecutivo/Resource/1/1/Tasas_agosto_2014.pdf
 
 Terminal Commands:
-    $ ogr2ogr states.shp Entidades_2013.shp -t_srs "+proj=longlat +ellps=WGS84 +no_defs +towgs84=0,0,0"
-    $ topojson -o mx_tj.json -s 1e-7 -q 1e5 states.shp -p state_code=+CVE_ENT,state_name=NOM_ENT
+    `$ ogr2ogr states.shp Entidades_2013.shp -t_srs "+proj=longlat +ellps=WGS84 +no_defs +towgs84=0,0,0"`
+    `$ topojson -o mx_tj.json -s 1e-7 -q 1e5 states.shp -p state_code=+CVE_ENT,state_name=NOM_ENT`
 
 ##State JSON files
 
