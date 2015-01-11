@@ -6,8 +6,7 @@ To generate the states in topojson I used: https://gist.github.com/diegovalle/51
 
 SHP states files: The Areas Geoestadísticas Estatales http://mapserver.inegi.org.mx/MGN/mge2013v6_0.zip available in here: http://www.inegi.org.mx/geo/contenidos/geoestadistica/M_Geoestadistico.aspx
 
-Crime statistics are rates taken from here: http://secretariadoejecutivosnsp.gob.mx/
-http://secretariadoejecutivosnsp.gob.mx/work/models/SecretariadoEjecutivo/Resource/1/1/Tasas_agosto_2014.pdf
+Crime statistics are rates taken from here: http://secretariadoejecutivo.gob.mx/incidencia-delictiva/incidencia-delictiva-fuero-comun.php (The link is continuously changing but the main website is the same:  http://secretariadoejecutivo.gob.mx/)
 
 Terminal Commands:
 
